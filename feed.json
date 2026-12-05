@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-05T07:44+09:00",
+ "updated_at": "2026-12-05T20:44+09:00",
  "weather": {
   "label": "曇り時々晴れ",
   "emoji": "⛅",
-  "high": 20,
+  "high": 19,
   "low": 9,
-  "precip": 32,
-  "current": 10
+  "precip": 39,
+  "current": 17
  },
  "muse": {
-  "used_percent": 22.0,
+  "used_percent": 24.0,
   "reset": "12/8 6:58",
   "plan": "無料枠"
  },
@@ -20,14 +20,14 @@
  },
  "deadline": {
   "next": {
+   "label": "Revolut 紹介キャンペーン（3回買い物）",
+   "date": "12/8",
+   "days_left": 3
+  },
+  "following": {
    "label": "LINE証券 パスキー登録",
    "date": "12/12",
    "days_left": 7
-  },
-  "following": {
-   "label": "ウィラーポイント失効（178pt）",
-   "date": "12/26",
-   "days_left": 21
   }
  }
 }
