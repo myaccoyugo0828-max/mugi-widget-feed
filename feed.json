@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-06T07:44+09:00",
+ "updated_at": "2026-12-07T07:44+09:00",
  "weather": {
-  "label": "雨",
-  "emoji": "🌧️",
-  "high": 21,
-  "low": 18,
-  "precip": 100,
-  "current": 21
+  "label": "霧雨",
+  "emoji": "🌦️",
+  "high": 20,
+  "low": 17,
+  "precip": 93,
+  "current": 17
  },
  "muse": {
-  "used_percent": 28.0,
+  "used_percent": 33.0,
   "reset": "12/8 6:58",
   "plan": "無料枠"
  },
@@ -22,12 +22,12 @@
   "next": {
    "label": "Revolut 紹介キャンペーン（3回買い物）",
    "date": "12/8",
-   "days_left": 2
+   "days_left": 1
   },
   "following": {
    "label": "LINE証券 パスキー登録",
    "date": "12/12",
-   "days_left": 6
+   "days_left": 5
   }
  }
 }
