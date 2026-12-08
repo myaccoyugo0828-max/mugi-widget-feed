@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-08T07:44+09:00",
+ "updated_at": "2026-12-09T07:44+09:00",
  "weather": {
-  "label": "霧雨",
-  "emoji": "🌦️",
-  "high": 22,
-  "low": 15,
-  "precip": 100,
-  "current": 20
+  "label": "曇り",
+  "emoji": "☁️",
+  "high": 18,
+  "low": 11,
+  "precip": 37,
+  "current": 14
  },
  "muse": {
-  "used_percent": 0.0,
+  "used_percent": 10.0,
   "reset": "12/15 6:58",
   "plan": "無料枠"
  },
@@ -22,12 +22,12 @@
   "next": {
    "label": "LINE証券 パスキー登録",
    "date": "12/12",
-   "days_left": 4
+   "days_left": 3
   },
   "following": {
    "label": "ウィラーポイント失効（178pt）",
    "date": "12/26",
-   "days_left": 18
+   "days_left": 17
   }
  }
 }
