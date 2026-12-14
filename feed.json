@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-14T07:44+09:00",
+ "updated_at": "2026-12-15T07:44+09:00",
  "weather": {
-  "label": "雨",
-  "emoji": "🌧️",
-  "high": 15,
-  "low": 11,
-  "precip": 100,
-  "current": 13
+  "label": "曇り",
+  "emoji": "☁️",
+  "high": 12,
+  "low": 8,
+  "precip": 57,
+  "current": 10
  },
  "muse": {
-  "used_percent": 41.0,
-  "reset": "12/15 6:58",
+  "used_percent": 0.0,
+  "reset": "12/22 6:58",
   "plan": "無料枠"
  },
  "gpt": {
@@ -20,14 +20,14 @@
  },
  "deadline": {
   "next": {
-   "label": "オルカン変更締切 15:29",
-   "date": "12/14",
-   "days_left": 0
+   "label": "ウィラーポイント失効（178pt）",
+   "date": "12/26",
+   "days_left": 11
   },
   "following": {
-   "label": "Revolut物理カード到着予定",
-   "date": "12/14",
-   "days_left": 0
+   "label": "FANG+・NVIDIA つみたて",
+   "date": "12/28",
+   "days_left": 13
   }
  }
 }
