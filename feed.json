@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-15T20:45+09:00",
+ "updated_at": "2026-12-16T07:44+09:00",
  "weather": {
-  "label": "曇り",
-  "emoji": "☁️",
-  "high": 12,
-  "low": 9,
-  "precip": 57,
-  "current": 10
+  "label": "霧雨",
+  "emoji": "🌦️",
+  "high": 13,
+  "low": 8,
+  "precip": 10,
+  "current": 8
  },
  "muse": {
-  "used_percent": 3.0,
+  "used_percent": 7.0,
   "reset": "12/22 6:58",
   "plan": "無料枠"
  },
@@ -22,12 +22,12 @@
   "next": {
    "label": "PayPayカード金額調整締切 21:59",
    "date": "12/20",
-   "days_left": 5
+   "days_left": 4
   },
   "following": {
    "label": "ウィラーポイント失効（178pt）",
    "date": "12/26",
-   "days_left": 11
+   "days_left": 10
   }
  }
 }
