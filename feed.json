@@ -1,15 +1,9 @@
 {
- "updated_at": "2026-12-17T07:44+09:00",
- "weather": {
-  "label": "強い雨",
-  "emoji": "🌧️",
-  "high": 16,
-  "low": 10,
-  "precip": 100,
-  "current": 11
- },
+ "updated_at": "2026-12-18T07:44+09:00",
+ "weather": null,
+ "weather_error": "'daily'",
  "muse": {
-  "used_percent": 12.0,
+  "used_percent": 19.0,
   "reset": "12/22 6:58",
   "plan": "無料枠"
  },
@@ -22,12 +16,12 @@
   "next": {
    "label": "PayPayカード金額調整締切 21:59",
    "date": "12/20",
-   "days_left": 3
+   "days_left": 2
   },
   "following": {
    "label": "bitbank パスキー必須化（暗号資産の出金など）",
    "date": "12/22",
-   "days_left": 5
+   "days_left": 4
   }
  }
 }
