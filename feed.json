@@ -1,9 +1,15 @@
 {
- "updated_at": "2026-12-18T07:44+09:00",
- "weather": null,
- "weather_error": "'daily'",
+ "updated_at": "2026-12-18T13:23+09:00",
+ "weather": {
+  "label": "晴れ時々曇り",
+  "emoji": "🌤️",
+  "high": 13,
+  "low": 10,
+  "precip": 2,
+  "current": 13
+ },
  "muse": {
-  "used_percent": 19.0,
+  "used_percent": 21.0,
   "reset": "12/22 6:58",
   "plan": "無料枠"
  },
