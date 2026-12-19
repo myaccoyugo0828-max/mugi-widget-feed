@@ -1,33 +1,27 @@
 {
- "updated_at": "2026-12-19T07:44+09:00",
- "weather": {
-  "label": "曇り時々晴れ",
-  "emoji": "⛅",
-  "high": 13,
-  "low": 8,
-  "precip": 2,
-  "current": 8
- },
+ "updated_at": "2026-12-20T07:44+09:00",
+ "weather": null,
+ "weather_error": "'daily'",
  "muse": {
-  "used_percent": 25.0,
+  "used_percent": 33.0,
   "reset": "12/22 6:58",
   "plan": "無料枠"
  },
  "gpt": {
-  "used_percent": 0.0,
+  "used_percent": 1.0,
   "reset": "1/11",
-  "as_of": "12/12"
+  "as_of": "12/19"
  },
  "deadline": {
   "next": {
    "label": "PayPayカード金額調整締切 21:59",
    "date": "12/20",
-   "days_left": 1
+   "days_left": 0
   },
   "following": {
    "label": "bitbank パスキー必須化（暗号資産の出金など）",
    "date": "12/22",
-   "days_left": 3
+   "days_left": 2
   }
  }
 }
