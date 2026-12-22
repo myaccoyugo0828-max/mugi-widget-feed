@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-22T07:44+09:00",
+ "updated_at": "2026-12-22T20:45+09:00",
  "weather": {
-  "label": "曇り時々晴れ",
-  "emoji": "⛅",
+  "label": "曇り",
+  "emoji": "☁️",
   "high": 13,
   "low": 6,
-  "precip": 8,
-  "current": 6
+  "precip": 25,
+  "current": 9
  },
  "muse": {
-  "used_percent": 0.0,
+  "used_percent": 4.0,
   "reset": "12/29 6:58",
   "plan": "無料枠"
  },
@@ -25,9 +25,9 @@
    "days_left": 0
   },
   "following": {
-   "label": "ウィラーポイント失効（178pt）",
-   "date": "12/26",
-   "days_left": 4
+   "label": "FANG+・NVIDIA 事前確認（12/28分）",
+   "date": "12/25",
+   "days_left": 3
   }
  }
 }
