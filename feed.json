@@ -1,33 +1,33 @@
 {
- "updated_at": "2026-12-23T07:44+09:00",
+ "updated_at": "2026-12-24T07:44+09:00",
  "weather": {
-  "label": "雨",
-  "emoji": "🌧️",
+  "label": "曇り",
+  "emoji": "☁️",
   "high": 13,
-  "low": 8,
-  "precip": 91,
-  "current": 8
+  "low": 9,
+  "precip": 47,
+  "current": 10
  },
  "muse": {
-  "used_percent": 9.0,
+  "used_percent": 20.0,
   "reset": "12/29 6:58",
   "plan": "無料枠"
  },
  "gpt": {
   "used_percent": 1.0,
   "reset": "1/11",
-  "as_of": "12/19"
+  "as_of": "12/23"
  },
  "deadline": {
   "next": {
    "label": "FANG+・NVIDIA 事前確認（12/28分）",
    "date": "12/25",
-   "days_left": 2
+   "days_left": 1
   },
   "following": {
    "label": "ウィラーポイント失効（178pt）",
    "date": "12/26",
-   "days_left": 3
+   "days_left": 2
   }
  }
 }
