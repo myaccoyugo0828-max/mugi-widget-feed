@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-29T08:44+09:00",
+ "updated_at": "2026-12-29T15:44+09:00",
  "weather": {
   "label": "曇り時々晴れ",
   "emoji": "⛅",
   "high": 10,
   "low": 7,
-  "precip": 24,
-  "current": 9
+  "precip": 22,
+  "current": 10
  },
  "muse": {
-  "used_percent": 0.0,
-  "reset": "1/5 5:58",
+  "used_percent": 1.0,
+  "reset": "1/4 22:58",
   "plan": "無料枠"
  },
  "gpt": {
