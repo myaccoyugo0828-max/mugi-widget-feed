@@ -1,12 +1,12 @@
 {
- "updated_at": "2027-01-01T15:44+09:00",
+ "updated_at": "2027-01-02T15:44+09:00",
  "weather": {
-  "label": "雪",
-  "emoji": "🌨️",
-  "high": 9,
+  "label": "曇り",
+  "emoji": "☁️",
+  "high": 6,
   "low": 3,
-  "precip": 72,
-  "current": 5
+  "precip": 24,
+  "current": 6
  },
  "muse": {
   "used_percent": 100.0,
